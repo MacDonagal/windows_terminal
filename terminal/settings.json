@@ -1,0 +1,216 @@
+{
+    "$help": "https://aka.ms/terminal-documentation",
+    "$schema": "https://aka.ms/terminal-profiles-schema",
+
+    // ───────────────────────── SpaceCorp // Windows Terminal ─────────────────────────
+    "defaultProfile": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+    "theme": "SpaceCorp",
+
+    "alwaysShowTabs": true,
+    "showTabsInTitlebar": true,
+    "useAcrylicInTabRow": true,
+    "tabWidthMode": "equal",
+    "centerOnLaunch": true,
+    "initialCols": 130,
+    "initialRows": 34,
+    "firstWindowPreference": "persistedWindowLayout",
+    "confirmCloseAllTabs": true,
+    "copyOnSelect": false,
+    "copyFormatting": "none",
+    "trimBlockSelection": true,
+    "minimizeToNotificationArea": true,
+    "wordDelimiters": " /\\()\"'-.,:;<>~!@#$%^&*|+=[]{}~?│",
+
+    "profiles": {
+        "defaults": {
+            "colorScheme": "SpaceCorp",
+            "font": {
+                "face": "JetBrainsMono Nerd Font",
+                "size": 11,
+                "cellHeight": "1.25",
+                "features": { "calt": 1, "liga": 1 }
+            },
+            "padding": "14, 10, 14, 6",
+            "cursorShape": "bar",
+            "cursorHeight": 25,
+            "opacity": 88,
+            "useAcrylic": true,
+            "backgroundImage": "ms-appdata:///local/spacecorp-bg.png",
+            "backgroundImageOpacity": 0.35,
+            "backgroundImageStretchMode": "uniformToFill",
+            "intenseTextStyle": "all",
+            "adjustIndistinguishableColors": "indexed",
+            "historySize": 50000,
+            "snapOnInput": true,
+            "scrollbarState": "hidden",
+            "autoMarkPrompts": true,
+            "showMarksOnScrollbar": true,
+            "bellStyle": ["window", "taskbar"],
+            "closeOnExit": "graceful",
+            "startingDirectory": "%USERPROFILE%"
+        },
+        "list": [
+            {
+                "guid": "{574e775e-4f2a-5b96-ac1e-a2962a402336}",
+                "name": "PowerShell",
+                "source": "Windows.Terminal.PowershellCore",
+                "tabColor": "#4F8CFF",
+                "hidden": false
+            },
+            {
+                "guid": "{61c54bbd-c2c6-5271-96e7-009a87ff44bf}",
+                "name": "Windows PowerShell 5.1",
+                "commandline": "%SystemRoot%\\System32\\WindowsPowerShell\\v1.0\\powershell.exe",
+                "tabColor": "#2B3A5E",
+                "hidden": false
+            },
+            {
+                "guid": "{0caa0dad-35be-5f56-a8ff-afceeeaa6101}",
+                "name": "Invite de commandes",
+                "commandline": "%SystemRoot%\\System32\\cmd.exe",
+                "hidden": false
+            },
+            {
+                "guid": "{b453ae62-4e3d-5e58-b989-0a998ec441b8}",
+                "name": "Azure Cloud Shell",
+                "source": "Windows.Terminal.Azure",
+                "hidden": true
+            },
+
+            // ── Homelab : adapte les hôtes / utilisateurs ─────────────────────────
+            {
+                "guid": "{6f1c2a10-5c0b-4c7e-9a51-5ac3c0e70001}",
+                "name": "Proxmox · pve01",
+                "commandline": "ssh root@pve01",
+                "icon": "🖥️",
+                "tabColor": "#D6973E"
+            },
+            {
+                "guid": "{6f1c2a10-5c0b-4c7e-9a51-5ac3c0e70002}",
+                "name": "TrueNAS",
+                "commandline": "ssh admin@truenas",
+                "icon": "💾",
+                "tabColor": "#A5A3F0"
+            },
+            {
+                "guid": "{6f1c2a10-5c0b-4c7e-9a51-5ac3c0e70003}",
+                "name": "Synology",
+                "commandline": "ssh admin@synology",
+                "icon": "🗄️",
+                "tabColor": "#38BDF8"
+            },
+            {
+                "guid": "{6f1c2a10-5c0b-4c7e-9a51-5ac3c0e70004}",
+                "name": "Home Assistant",
+                "commandline": "ssh root@homeassistant",
+                "icon": "🏠",
+                "tabColor": "#4ADE80"
+            },
+
+            // ── Mode rétro (shader CRT expérimental) ─────────────────────────────
+            {
+                "guid": "{6f1c2a10-5c0b-4c7e-9a51-5ac3c0e70099}",
+                "name": "SpaceCorp Retro",
+                "commandline": "pwsh.exe -NoLogo",
+                "icon": "📟",
+                "colorScheme": "SpaceCorp Phosphor",
+                "backgroundImage": "none",
+                "opacity": 100,
+                "useAcrylic": false,
+                "cursorShape": "filledBox",
+                "experimental.pixelShaderPath": "%USERPROFILE%\\.config\\spacecorp\\crt.hlsl"
+            }
+        ]
+    },
+
+    "schemes": [
+        {
+            "name": "SpaceCorp",
+            "background": "#0B1120",
+            "foreground": "#E2E8F0",
+            "cursorColor": "#4F8CFF",
+            "selectionBackground": "#2A3A5E",
+            "black": "#111A2E",
+            "red": "#F87171",
+            "green": "#4ADE80",
+            "yellow": "#D6973E",
+            "blue": "#4F8CFF",
+            "purple": "#A5A3F0",
+            "cyan": "#38BDF8",
+            "white": "#CBD5E1",
+            "brightBlack": "#475569",
+            "brightRed": "#FCA5A5",
+            "brightGreen": "#86EFAC",
+            "brightYellow": "#F2B866",
+            "brightBlue": "#7AA7FF",
+            "brightPurple": "#C4C2FF",
+            "brightCyan": "#7DD3FC",
+            "brightWhite": "#F8FAFC"
+        },
+        {
+            "name": "SpaceCorp Phosphor",
+            "background": "#050A08",
+            "foreground": "#7CFFB2",
+            "cursorColor": "#7CFFB2",
+            "selectionBackground": "#1F4D35",
+            "black": "#050A08",
+            "red": "#FF6B6B",
+            "green": "#4DFF9A",
+            "yellow": "#E6D36A",
+            "blue": "#5FD7FF",
+            "purple": "#B7A6FF",
+            "cyan": "#66FFE0",
+            "white": "#B8FFD6",
+            "brightBlack": "#2E6B4A",
+            "brightRed": "#FF8F8F",
+            "brightGreen": "#9DFFC4",
+            "brightYellow": "#FFF3A0",
+            "brightBlue": "#9AE6FF",
+            "brightPurple": "#D6CCFF",
+            "brightCyan": "#A8FFF0",
+            "brightWhite": "#E9FFF2"
+        }
+    ],
+
+    "themes": [
+        {
+            "name": "SpaceCorp",
+            "window": {
+                "applicationTheme": "dark",
+                "useMica": true
+            },
+            "tabRow": {
+                "background": "#0B1120CC",
+                "unfocusedBackground": "#0B1120CC"
+            },
+            "tab": {
+                "background": "terminalBackground",
+                "unfocusedBackground": "#00000000",
+                "showCloseButton": "hover"
+            }
+        }
+    ],
+
+    "actions": [
+        { "command": { "action": "copy", "singleLine": false }, "keys": "ctrl+c" },
+        { "command": "paste", "keys": "ctrl+v" },
+        { "command": "find", "keys": "ctrl+shift+f" },
+
+        { "command": { "action": "splitPane", "split": "right",  "splitMode": "duplicate" }, "keys": "alt+shift+l" },
+        { "command": { "action": "splitPane", "split": "down",   "splitMode": "duplicate" }, "keys": "alt+shift+j" },
+        { "command": { "action": "moveFocus", "direction": "left"  }, "keys": "alt+h" },
+        { "command": { "action": "moveFocus", "direction": "down"  }, "keys": "alt+j" },
+        { "command": { "action": "moveFocus", "direction": "up"    }, "keys": "alt+k" },
+        { "command": { "action": "moveFocus", "direction": "right" }, "keys": "alt+l" },
+        { "command": "togglePaneZoom", "keys": "alt+z" },
+        { "command": "closePane", "keys": "ctrl+shift+w" },
+
+        { "command": { "action": "scrollToMark", "direction": "previous" }, "keys": "ctrl+up" },
+        { "command": { "action": "scrollToMark", "direction": "next" },     "keys": "ctrl+down" },
+
+        { "command": { "action": "splitPane", "split": "right", "size": 0.4, "commandline": "btop4win.exe" }, "keys": "ctrl+alt+b", "name": "btop en panneau" },
+        { "command": "toggleShaderEffects", "keys": "ctrl+alt+r", "name": "Activer/désactiver le shader CRT" },
+        { "command": "toggleFocusMode", "keys": "ctrl+alt+f" },
+        { "command": { "action": "globalSummon", "name": "_quake", "dropdownDuration": 150 }, "keys": "win+sc(41)" }
+    ]
+}
