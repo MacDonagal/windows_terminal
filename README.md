@@ -2,6 +2,15 @@
 
 Windows Terminal + PowerShell en mode full geek, aux couleurs SpaceCorp (même palette que le thème Guacamole).
 
+## Aperçu
+
+![Accueil : fastfetch + prompt Oh My Posh](screenshots/apercu-accueil.png)
+
+![Panneaux : commande lab, erreur, profil Retro](screenshots/apercu-panneaux.png)
+
+> Maquettes rendues avec la palette, la police (JetBrainsMono Nerd Font) et la structure de prompt réelles de ce dépôt.
+> Les infos système affichées sont des exemples ; le rendu final dans Windows Terminal peut légèrement différer.
+
 ## Contenu
 
 | Élément | Fichier |
