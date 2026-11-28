@@ -8,6 +8,23 @@ Windows Terminal + PowerShell en mode full geek, aux couleurs SpaceCorp (même p
 
 ![Panneaux : commande lab, erreur, profil Retro](screenshots/apercu-panneaux.png)
 
+<details>
+<summary>Plus d'aperçus</summary>
+
+**Les états du prompt** : dépôt propre, modifs en cours, branche divergée, mode admin, erreur, prompt replié
+
+![États du prompt Oh My Posh](screenshots/apercu-prompt.png)
+
+**Profil SSH homelab** (onglet Proxmox)
+
+![Session SSH Proxmox](screenshots/apercu-ssh-proxmox.png)
+
+**Profil SpaceCorp Retro** (palette phosphore + shader CRT)
+
+![Profil Retro](screenshots/apercu-retro.png)
+
+</details>
+
 > Maquettes rendues avec la palette, la police (JetBrainsMono Nerd Font) et la structure de prompt réelles de ce dépôt.
 > Les infos système affichées sont des exemples ; le rendu final dans Windows Terminal peut légèrement différer.
 
